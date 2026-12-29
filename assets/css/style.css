@@ -301,6 +301,6 @@ img { max-width: 100%; display: block; }
 
 /* ---------- 14. Confirmer sa présence ---------- */
 .rsvp { text-align: center; margin-top: 2rem; }
-.rsvp__list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.rsvp__list { list-style: none; padding: 0; margin: 0; }
 .rsvp__list li { padding: .35rem 0; color: var(--muted); }
 .rsvp__list li::before { content: "❦"; color: var(--rose-deep); margin-right: .6rem; }
