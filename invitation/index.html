@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!-- Programme à partir de 15h. Les modifications communes se font aussi dans ../index.html. -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angelo &amp; Audrey · 27 février 2027</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Toutes les informations du mariage d'Angelo et Audrey, le samedi 27 février 2027 : programme, lieux, couchage sur place.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========== EN-TÊTE ET MENU ========== -->
+  <header class="site-header" id="haut">
+    <nav class="nav" aria-label="Menu principal">
+      <a class="nav__logo" href="#accueil">A <span>&amp;</span> A</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Ouvrir le menu</span>
+        <span class="nav__bar"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#lieux">Lieux</a></li>
+        <li><a href="#couchage">Dormir sur place</a></li>
+        <li><a href="#musique">Chanter</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="accueil">
+      <div class="hero__inner">
+        <p class="hero__kicker">Nous nous marions</p>
+        <h1 class="hero__names">Angelo <span class="hero__amp">&amp;</span> Audrey</h1>
+        <p class="hero__date">
+          <time datetime="2027-02-27">Samedi 27 février 2027</time>
+        </p>
+        <p class="hero__place">Cergy · Vexin-sur-Epte</p>
+
+        <div class="countdown" id="countdown" data-target="2027-02-27T15:00:00+01:00" aria-label="Compte à rebours jusqu'au mariage">
+          <div class="countdown__item"><span data-unit="days">--</span><small>jours</small></div>
+          <div class="countdown__item"><span data-unit="hours">--</span><small>heures</small></div>
+          <div class="countdown__item"><span data-unit="minutes">--</span><small>minutes</small></div>
+          <div class="countdown__item"><span data-unit="seconds">--</span><small>secondes</small></div>
+        </div>
+
+        <a class="btn btn--light" href="#programme">Découvrir le programme</a>
+      </div>
+    </section>
+
+    <!-- ========== PROGRAMME ========== -->
+    <section class="section" id="programme">
+      <div class="container">
+        <p class="section__kicker">Le jour J</p>
+        <h2 class="section__title">Programme</h2>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <time class="timeline__time" datetime="2027-02-27T15:00">15h</time>
+            <div class="timeline__body">
+              <h3>Cérémonie</h3>
+              <p>Temple des Touleuses, Cergy</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <time class="timeline__time" datetime="2027-02-27T17:00">17h</time>
+            <div class="timeline__body">
+              <h3>Réception</h3>
+              <p>La Grange de Fontenay, Vexin-sur-Epte</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== LIEUX ET ADRESSES ========== -->
+    <section class="section section--tinted" id="lieux">
+      <div class="container">
+        <p class="section__kicker">Où nous retrouver</p>
+        <h2 class="section__title">Lieux et adresses</h2>
+
+        <div class="cards">
+
+          <article class="card">
+            <p class="card__time">15h</p>
+            <h3 class="card__title">Cérémonie</h3>
+            <p class="card__place">Temple des Touleuses</p>
+            <address>19, place des Touleuses<br>95000 Cergy</address>
+            <div class="card__links">
+              <a class="btn btn--small" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/search/?api=1&amp;query=Temple+des+Touleuses+19+place+des+Touleuses+95000+Cergy">Google Maps</a>
+              <a class="btn btn--small btn--ghost" target="_blank" rel="noopener"
+                 href="https://waze.com/ul?q=19%20place%20des%20Touleuses%2095000%20Cergy&amp;navigate=yes">Waze</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="card__time">17h</p>
+            <h3 class="card__title">Réception</h3>
+            <p class="card__place">La Grange de Fontenay</p>
+            <address>35, Grande Rue<br>27510 Vexin-sur-Epte</address>
+            <div class="card__links">
+              <a class="btn btn--small" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/search/?api=1&amp;query=La+Grange+de+Fontenay+35+Grande+Rue+27510+Vexin-sur-Epte">Google Maps</a>
+              <a class="btn btn--small btn--ghost" target="_blank" rel="noopener"
+                 href="https://waze.com/ul?q=35%20Grande%20Rue%2027510%20Vexin-sur-Epte&amp;navigate=yes">Waze</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DORMIR SUR PLACE ========== -->
+    <section class="section" id="couchage">
+      <div class="container container--narrow">
+        <p class="section__kicker">Après la fête</p>
+        <h2 class="section__title">Dormir sur place</h2>
+
+        <p class="lead">
+          Vous pouvez passer la nuit à La Grange de Fontenay, sur le lieu de la réception,
+          pour profiter de la soirée sans reprendre la route.
+        </p>
+
+        <div class="price">
+          <p class="price__amount">37,25 €</p>
+          <p class="price__unit">par personne, pour la nuit</p>
+        </div>
+
+        <div class="notice" role="note">
+          <p class="notice__title">Prévenez-nous avant le 17&nbsp;janvier 2027</p>
+          <p>
+            Les places sont à réserver à l'avance. Si vous souhaitez dormir sur place,
+            dites-le-nous directement avant le <strong>17&nbsp;janvier 2027</strong>,
+            en précisant le nombre de personnes.
+          </p>
+          <a class="btn" href="#contact">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CHANTER PENDANT LE REPAS ========== -->
+    <section class="section section--rose" id="musique">
+      <div class="container container--narrow">
+        <p class="section__kicker">Pendant le repas</p>
+        <h2 class="section__title">Envie de chanter ?</h2>
+
+        <p class="lead">
+          Un moment musical est prévu pendant le repas : chacun pourra chanter s'il en a envie.
+        </p>
+        <p>
+          Vous pouvez tout à fait vous décider sur place. Mais si vous savez déjà ce que vous aimeriez
+          chanter, prévenez à l'avance la personne qui s'occupe de la musique et indiquez-lui le morceau.
+          Plus c'est préparé, plus ce sera simple le jour J. Ce n'est pas obligatoire, et rien ne presse.
+        </p>
+
+        <div class="contact-card">
+          <p class="contact-card__label">Contact musique</p>
+          <!-- À COMPLÉTER : nom et téléphone ou e-mail de la personne en charge de la musique -->
+          <p class="contact-card__name">Nom à venir</p>
+          <p class="contact-card__info">Coordonnées bientôt disponibles</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container container--narrow">
+        <p class="section__kicker">Une question ?</p>
+        <h2 class="section__title">Nous contacter</h2>
+
+        <p class="lead">
+          Pour nous dire si vous dormez sur place, ou pour toute autre question, écrivez-nous ou appelez-nous.
+        </p>
+
+        <div class="contact-grid">
+          <!-- À COMPLÉTER : remplacer les coordonnées ci-dessous -->
+          <div class="contact-card">
+            <p class="contact-card__label">Angelo</p>
+            <p class="contact-card__info">Téléphone à venir</p>
+          </div>
+          <div class="contact-card">
+            <p class="contact-card__label">Audrey</p>
+            <p class="contact-card__info">Téléphone à venir</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="site-footer">
+    <p class="site-footer__names">Angelo &amp; Audrey</p>
+    <p>27 février 2027</p>
+    <!-- Plus tard : <a href="photos.html">Voir les photos</a> -->
+    <a class="site-footer__top" href="#accueil">Retour en haut</a>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

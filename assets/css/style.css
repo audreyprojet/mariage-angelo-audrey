@@ -5,14 +5,17 @@
 
 /* ---------- 1. Variables : couleurs, polices, espacements ---------- */
 :root {
-  --ivory: #f8f4ee;
-  --sand: #efe7db;
-  --ink: #2e2a26;
-  --muted: #6f665d;
-  --olive: #3f4a3a;
-  --olive-dark: #2c3429;
-  --gold: #b08d57;
-  --line: #ddd2c2;
+  /* Direction artistique : marron, bleu poudré, vieux rose, dentelle */
+  --cream: #f7f0e8;
+  --blue: #c2d9eb;          /* powder blue */
+  --blue-light: #e3edf5;
+  --rose: #c49a98;          /* vieux rose */
+  --rose-light: #f0e2df;
+  --brown: #7a4d2c;         /* earth brown */
+  --espresso: #3b2519;
+  --ink: #3b2519;
+  --muted: #7d6656;
+  --line: #e0d0c2;
 
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Jost", system-ui, sans-serif;
@@ -20,6 +23,10 @@
   --radius: 6px;
   --space: clamp(4rem, 10vw, 7rem);
   --header-h: 64px;
+  --lace-h: 16px;
+  /* Motif de dentelle (copie de assets/img/dentelle.svg), en ligne pour fonctionner partout */
+  --lace: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath fill-rule='evenodd' fill='%23000' d=' M0 16 V10 A20 10 0 0 1 40 10 V16 Z M18 6.5 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 Z M9.6 9.6 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 Z M28 9.6 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 Z M4.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M14.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M24.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M34.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z'/%3E%3Ccircle cx='20' cy='1.2' r='1.2' fill='%23000'/%3E%3C/svg%3E");
+  --rose-deep: #a26d6b;
 }
 
 /* ---------- 2. Base ---------- */
@@ -36,7 +43,7 @@ body {
   font-size: 1.0625rem;
   line-height: 1.7;
   color: var(--ink);
-  background: var(--ivory);
+  background: var(--cream);
 }
 
 h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.15; margin: 0; }
@@ -57,10 +64,10 @@ img { max-width: 100%; display: block; }
 .btn {
   display: inline-block;
   padding: .8rem 1.6rem;
-  border: 1px solid var(--olive);
+  border: 1px solid var(--brown);
   border-radius: 999px;
-  background: var(--olive);
-  color: var(--ivory);
+  background: var(--brown);
+  color: var(--cream);
   font-family: var(--font-sans);
   font-size: .85rem;
   font-weight: 400;
@@ -69,12 +76,12 @@ img { max-width: 100%; display: block; }
   text-decoration: none;
   transition: background .2s, color .2s, border-color .2s;
 }
-.btn:hover { background: var(--olive-dark); border-color: var(--olive-dark); }
+.btn:hover { background: var(--espresso); border-color: var(--espresso); }
 .btn--small { padding: .55rem 1.1rem; font-size: .75rem; }
-.btn--ghost { background: transparent; color: var(--olive); }
-.btn--ghost:hover { background: var(--olive); color: var(--ivory); }
-.btn--light { background: transparent; border-color: rgba(248, 244, 238, .6); color: var(--ivory); }
-.btn--light:hover { background: var(--ivory); color: var(--olive-dark); border-color: var(--ivory); }
+.btn--ghost { background: transparent; color: var(--brown); }
+.btn--ghost:hover { background: var(--brown); color: var(--cream); }
+.btn--light { background: transparent; border-color: rgba(247, 240, 232, .6); color: var(--cream); }
+.btn--light:hover { background: var(--cream); color: var(--espresso); border-color: var(--cream); }
 
 /* ---------- 4. En-tête et menu ---------- */
 .site-header {
@@ -83,7 +90,7 @@ img { max-width: 100%; display: block; }
   transition: background .3s, box-shadow .3s;
 }
 .site-header.is-scrolled {
-  background: rgba(248, 244, 238, .95);
+  background: rgba(247, 240, 232, .95);
   backdrop-filter: blur(8px);
   box-shadow: 0 1px 0 var(--line);
 }
@@ -95,19 +102,19 @@ img { max-width: 100%; display: block; }
 }
 .nav__logo {
   font-family: var(--font-serif); font-size: 1.5rem; text-decoration: none;
-  color: var(--ivory); transition: color .3s;
+  color: var(--cream); transition: color .3s;
 }
-.nav__logo span { color: var(--gold); font-style: italic; }
+.nav__logo span { color: var(--rose); font-style: italic; }
 .is-scrolled .nav__logo { color: var(--ink); }
 
 .nav__menu { list-style: none; margin: 0; padding: 0; display: flex; gap: 2rem; }
 .nav__menu a {
   font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none;
-  color: var(--ivory); transition: color .3s;
+  color: var(--cream); transition: color .3s;
 }
-.nav__menu a:hover { color: var(--gold); }
+.nav__menu a:hover { color: var(--rose); }
 .is-scrolled .nav__menu a { color: var(--ink); }
-.is-scrolled .nav__menu a:hover { color: var(--gold); }
+.is-scrolled .nav__menu a:hover { color: var(--rose); }
 
 .nav__toggle { display: none; }
 
@@ -120,7 +127,7 @@ img { max-width: 100%; display: block; }
   .nav__bar::before,
   .nav__bar::after {
     position: absolute; left: 10px; width: 24px; height: 1.5px;
-    background: var(--ivory); content: ""; transition: transform .3s, background .3s;
+    background: var(--cream); content: ""; transition: transform .3s, background .3s;
   }
   .nav__bar { top: 21px; }
   .nav__bar::before { top: -7px; left: 0; }
@@ -138,7 +145,7 @@ img { max-width: 100%; display: block; }
   .nav__menu {
     position: fixed; inset: 0; z-index: -1;
     flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
-    background: var(--ivory);
+    background: var(--cream);
     opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
   }
   .nav__menu a { color: var(--ink); font-size: 1rem; }
@@ -151,18 +158,22 @@ img { max-width: 100%; display: block; }
   display: grid; place-items: center;
   padding: calc(var(--header-h) + 2rem) 1.25rem 3rem;
   text-align: center;
-  color: var(--ivory);
-  /* Pour mettre une photo : remplacer par
-     background: linear-gradient(rgba(30,34,28,.55), rgba(30,34,28,.55)), url("../img/hero.jpg") center / cover; */
+  color: var(--cream);
+  /* Photo retouchée en tons chauds (assets/img/hero.jpg), assombrie en haut pour lire le texte */
   background:
-    radial-gradient(ellipse at 50% 30%, rgba(176, 141, 87, .22), transparent 60%),
-    linear-gradient(180deg, var(--olive) 0%, var(--olive-dark) 100%);
+    linear-gradient(180deg, rgba(59, 37, 25, .55) 0%, rgba(59, 37, 25, .25) 55%, rgba(59, 37, 25, .1) 100%),
+    url("../img/hero.jpg") center bottom / cover no-repeat,
+    var(--espresso);
+  align-items: start;
+  padding-top: calc(var(--header-h) + clamp(2rem, 8vh, 5rem));
+  position: relative;
 }
+.hero__inner { text-shadow: 0 1px 18px rgba(30, 18, 12, .45); }
 .hero__kicker {
   font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; opacity: .85; margin-bottom: 1.5rem;
 }
 .hero__names { font-size: clamp(3.2rem, 12vw, 7.5rem); font-weight: 400; }
-.hero__amp { display: block; font-style: italic; color: var(--gold); font-size: .6em; line-height: 1.1; }
+.hero__amp { display: block; font-style: italic; color: var(--rose); font-size: .6em; line-height: 1.1; }
 @media (min-width: 761px) { .hero__amp { display: inline; } }
 .hero__date {
   font-family: var(--font-serif); font-size: clamp(1.4rem, 4vw, 2rem); font-style: italic;
@@ -179,9 +190,8 @@ img { max-width: 100%; display: block; }
 
 /* ---------- 6. Sections ---------- */
 .section { padding: var(--space) 0; }
-.section--tinted { background: var(--sand); }
 .section__kicker {
-  text-align: center; color: var(--gold);
+  text-align: center; color: var(--rose-deep);
   font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; margin-bottom: .5rem;
 }
 .section__title { text-align: center; font-size: clamp(2.4rem, 6vw, 3.5rem); margin-bottom: 3rem; }
@@ -195,19 +205,19 @@ img { max-width: 100%; display: block; }
 .timeline__item { display: grid; grid-template-columns: 5.5rem 1fr; gap: 2rem; padding: 1.25rem 0; position: relative; }
 .timeline__item::before {
   content: ""; position: absolute; left: calc(5.5rem - 5px); top: 1.85rem;
-  width: 11px; height: 11px; border-radius: 50%; background: var(--ivory); border: 1px solid var(--gold);
+  width: 11px; height: 11px; border-radius: 50%; background: var(--cream); border: 1px solid var(--rose);
 }
-.timeline__time { font-family: var(--font-serif); font-size: 2rem; color: var(--olive); line-height: 1.2; }
+.timeline__time { font-family: var(--font-serif); font-size: 2rem; color: var(--brown); line-height: 1.2; }
 .timeline__body h3 { font-size: 1.7rem; }
 .timeline__body p { color: var(--muted); margin: 0; }
 
 /* ---------- 8. Lieux (cartes) ---------- */
 .cards { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .card {
-  background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 2rem; text-align: center; display: flex; flex-direction: column;
 }
-.card__time { font-family: var(--font-serif); font-size: 1.6rem; color: var(--gold); margin-bottom: .25rem; }
+.card__time { font-family: var(--font-serif); font-size: 1.6rem; color: var(--rose-deep); margin-bottom: .25rem; }
 .card__title { font-size: 1.9rem; }
 .card__place { font-weight: 400; margin: .5rem 0; }
 .card address { color: var(--muted); margin-bottom: 1.5rem; }
@@ -215,35 +225,36 @@ img { max-width: 100%; display: block; }
 
 /* ---------- 9. Couchage ---------- */
 .price { text-align: center; margin: 2.5rem 0; }
-.price__amount { font-family: var(--font-serif); font-size: clamp(3rem, 10vw, 4.5rem); color: var(--olive); line-height: 1; margin: 0; }
+.price__amount { font-family: var(--font-serif); font-size: clamp(3rem, 10vw, 4.5rem); color: var(--brown); line-height: 1; margin: 0; }
 .price__unit { color: var(--muted); letter-spacing: .08em; }
 .notice {
-  border: 1px solid var(--gold); border-radius: var(--radius); background: #fffaf2;
+  position: relative; margin-top: var(--lace-h);
+  border: 0; border-radius: 0; background: var(--rose-light);
   padding: 2rem; text-align: center;
 }
-.notice__title { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; color: var(--olive-dark); }
+.notice__title { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; color: var(--espresso); }
 
 /* ---------- 10. Musique et contact ---------- */
 .contact-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 2rem; }
 .contact-card {
-  background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 1.75rem; text-align: center; margin-top: 2rem;
 }
 .contact-grid .contact-card { margin-top: 0; }
-.section--tinted .contact-card { background: var(--ivory); }
-.contact-card__label { font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
+.section--tinted .contact-card, .section--rose .contact-card { background: var(--cream); }
+.contact-card__label { font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rose-deep); margin-bottom: .5rem; }
 .contact-card__name { font-family: var(--font-serif); font-size: 1.6rem; margin-bottom: .25rem; }
 .contact-card__info { color: var(--muted); margin: 0; }
 
 /* ---------- 11. Pied de page ---------- */
 .site-footer {
-  background: var(--olive-dark); color: var(--ivory); text-align: center; padding: 3.5rem 1.25rem;
+  background: var(--espresso); color: var(--cream); text-align: center; padding: 3.5rem 1.25rem;
 }
 .site-footer p { margin: 0 0 .25rem; opacity: .8; }
 .site-footer__names { font-family: var(--font-serif); font-size: 2rem; opacity: 1 !important; }
 .site-footer__top {
   display: inline-block; margin-top: 1.5rem; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase;
-  color: var(--gold); text-decoration: none;
+  color: var(--rose); text-decoration: none;
 }
 
 /* ---------- 12. Petites animations à l'apparition ---------- */
@@ -261,4 +272,35 @@ img { max-width: 100%; display: block; }
   .timeline__item { grid-template-columns: 4rem 1fr; gap: 1.5rem; }
   .timeline__item::before { left: calc(4rem - 5px); }
   .timeline__time { font-size: 1.6rem; }
+}
+
+/* ---------- 13. Dentelle ---------- */
+/* Chaque section porte une bordure de dentelle à son sommet, de sa propre couleur.
+   Le motif est dans assets/img/dentelle.svg, utilisé comme masque pour pouvoir changer la couleur. */
+.section, .site-footer { position: relative; --bg: var(--cream); background: var(--bg); }
+.section--tinted { --bg: var(--blue-light); }
+.section--rose { --bg: var(--rose-light); }
+.site-footer { --bg: var(--espresso); }
+.section::before,
+.site-footer::before,
+.notice::before,
+.notice::after {
+  content: ""; position: absolute; left: 0; right: 0; height: var(--lace-h);
+  background: var(--bg);
+  -webkit-mask: var(--lace) repeat-x center / 40px var(--lace-h);
+          mask: var(--lace) repeat-x center / 40px var(--lace-h);
+  pointer-events: none; z-index: 2;
+}
+.section::before, .site-footer::before { top: calc(var(--lace-h) * -1 + 1px); }
+.notice { --bg: var(--rose-light); }
+.notice::before { top: calc(var(--lace-h) * -1 + 1px); }
+.notice::after { bottom: calc(var(--lace-h) * -1 + 1px); transform: scaleY(-1); }
+.notice { margin-bottom: var(--lace-h); }
+
+/* Petit ornement sous les titres */
+.section__title::after {
+  content: ""; display: block; width: 80px; height: 8px; margin: 1rem auto 0;
+  background: var(--rose);
+  -webkit-mask: var(--lace) repeat-x center / 16px 8px;
+          mask: var(--lace) repeat-x center / 16px 8px;
 }

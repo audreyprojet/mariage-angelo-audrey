@@ -1,11 +1,11 @@
 // Mariage Angelo & Audrey · script partagé
 
-// ---------- Compte à rebours (heure de Paris, début à 13h) ----------
+// ---------- Compte à rebours (date lue dans data-target, heure de Paris) ----------
 (function countdown() {
   const root = document.getElementById("countdown");
   if (!root) return;
 
-  const target = new Date("2027-02-27T13:00:00+01:00").getTime();
+  const target = new Date(root.dataset.target || "2027-02-27T13:15:00+01:00").getTime();
   const els = {
     days: root.querySelector('[data-unit="days"]'),
     hours: root.querySelector('[data-unit="hours"]'),
