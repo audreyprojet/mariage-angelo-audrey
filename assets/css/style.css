@@ -18,14 +18,15 @@
   --line: #e0d0c2;
 
   --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Pinyon Script", "Cormorant Garamond", cursive;
   --font-sans: "Jost", system-ui, sans-serif;
 
   --radius: 6px;
   --space: clamp(4rem, 10vw, 7rem);
   --header-h: 64px;
-  --lace-h: 16px;
+  --lace-h: 26px;
   /* Motif de dentelle (copie de assets/img/dentelle.svg), en ligne pour fonctionner partout */
-  --lace: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath fill-rule='evenodd' fill='%23000' d=' M0 16 V10 A20 10 0 0 1 40 10 V16 Z M18 6.5 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 Z M9.6 9.6 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 Z M28 9.6 a1.2 1.2 0 1 0 2.4 0 a1.2 1.2 0 1 0 -2.4 0 Z M4.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M14.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M24.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z M34.1 13 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z'/%3E%3Ccircle cx='20' cy='1.2' r='1.2' fill='%23000'/%3E%3C/svg%3E");
+  --lace: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='26' viewBox='0 0 48 26'%3E%3Cpath fill-rule='evenodd' fill='%23000' d='M0 26 V14 A24 10 0 0 1 48 14 V26 Z M21.60 15.00 a2.4 2.4 0 1 0 4.8 0 a2.4 2.4 0 1 0 -4.8 0 Z M17.26 12.95 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M18.89 10.54 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M21.45 9.18 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M24.35 9.18 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M26.91 10.54 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M28.54 12.95 a1.1 1.1 0 1 0 2.2 0 a1.1 1.1 0 1 0 -2.2 0 Z M5.00 13.20 a1.0 1.0 0 1 0 2.0 0 a1.0 1.0 0 1 0 -2.0 0 Z M41.00 13.20 a1.0 1.0 0 1 0 2.0 0 a1.0 1.0 0 1 0 -2.0 0 Z M4 20.2 L5.8 22 L4 23.8 L2.2 22 Z M12 20.2 L13.8 22 L12 23.8 L10.2 22 Z M20 20.2 L21.8 22 L20 23.8 L18.2 22 Z M28 20.2 L29.8 22 L28 23.8 L26.2 22 Z M36 20.2 L37.8 22 L36 23.8 L34.2 22 Z M44 20.2 L45.8 22 L44 23.8 L42.2 22 Z'/%3E%3Cpath fill='%23000' d='M1.98 7.72 a1.15 1.15 0 1 0 2.3 0 a1.15 1.15 0 1 0 -2.3 0 Z M11.04 4.16 a1.15 1.15 0 1 0 2.3 0 a1.15 1.15 0 1 0 -2.3 0 Z M22.85 2.90 a1.15 1.15 0 1 0 2.3 0 a1.15 1.15 0 1 0 -2.3 0 Z M34.66 4.16 a1.15 1.15 0 1 0 2.3 0 a1.15 1.15 0 1 0 -2.3 0 Z M43.72 7.72 a1.15 1.15 0 1 0 2.3 0 a1.15 1.15 0 1 0 -2.3 0 Z'/%3E%3C/svg%3E");
   --rose-deep: #a26d6b;
 }
 
@@ -172,8 +173,8 @@ img { max-width: 100%; display: block; }
 .hero__kicker {
   font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; opacity: .85; margin-bottom: 1.5rem;
 }
-.hero__names { font-size: clamp(3.2rem, 12vw, 7.5rem); font-weight: 400; }
-.hero__amp { display: block; font-style: italic; color: var(--rose); font-size: .6em; line-height: 1.1; }
+.hero__names { font-family: var(--font-script); font-size: clamp(3.6rem, 13vw, 8rem); font-weight: 400; line-height: 1.1; }
+.hero__amp { display: block; color: var(--rose); font-size: .7em; line-height: 1; }
 @media (min-width: 761px) { .hero__amp { display: inline; } }
 .hero__date {
   font-family: var(--font-serif); font-size: clamp(1.4rem, 4vw, 2rem); font-style: italic;
@@ -251,7 +252,7 @@ img { max-width: 100%; display: block; }
   background: var(--espresso); color: var(--cream); text-align: center; padding: 3.5rem 1.25rem;
 }
 .site-footer p { margin: 0 0 .25rem; opacity: .8; }
-.site-footer__names { font-family: var(--font-serif); font-size: 2rem; opacity: 1 !important; }
+.site-footer__names { font-family: var(--font-script); font-size: 2rem; opacity: 1 !important; }
 .site-footer__top {
   display: inline-block; margin-top: 1.5rem; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase;
   color: var(--rose); text-decoration: none;
@@ -287,8 +288,8 @@ img { max-width: 100%; display: block; }
 .notice::after {
   content: ""; position: absolute; left: 0; right: 0; height: var(--lace-h);
   background: var(--bg);
-  -webkit-mask: var(--lace) repeat-x center / 40px var(--lace-h);
-          mask: var(--lace) repeat-x center / 40px var(--lace-h);
+  -webkit-mask: var(--lace) repeat-x center / 48px var(--lace-h);
+          mask: var(--lace) repeat-x center / 48px var(--lace-h);
   pointer-events: none; z-index: 2;
 }
 .section::before, .site-footer::before { top: calc(var(--lace-h) * -1 + 1px); }
@@ -297,10 +298,3 @@ img { max-width: 100%; display: block; }
 .notice::after { bottom: calc(var(--lace-h) * -1 + 1px); transform: scaleY(-1); }
 .notice { margin-bottom: var(--lace-h); }
 
-/* Petit ornement sous les titres */
-.section__title::after {
-  content: ""; display: block; width: 80px; height: 8px; margin: 1rem auto 0;
-  background: var(--rose);
-  -webkit-mask: var(--lace) repeat-x center / 16px 8px;
-          mask: var(--lace) repeat-x center / 16px 8px;
-}
