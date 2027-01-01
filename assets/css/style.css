@@ -304,3 +304,8 @@ img { max-width: 100%; display: block; }
 .rsvp__list { list-style: none; padding: 0; margin: 0; }
 .rsvp__list li { padding: .35rem 0; color: var(--muted); }
 .rsvp__list li::before { content: "❦"; color: var(--rose-deep); margin-right: .6rem; }
+.price__note { color: var(--rose-deep); font-style: italic; margin: 0; }
+.contact-card__info a { text-decoration: none; font-size: 1.15rem; color: var(--ink); }
+.contact-card__info a:hover { color: var(--brown); }
+#musique .contact-grid { margin-top: 2rem; }
+.price__unit { margin-bottom: .15rem; }

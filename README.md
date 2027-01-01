@@ -19,8 +19,6 @@ HTML, CSS et JavaScript, sans framework. Pour voir le site, ouvrir `index.html` 
 
 ## À compléter
 
-Les endroits à remplir sont marqués `À COMPLÉTER` dans `index.html` :
-- coordonnées d'Angelo et d'Audrey (section Contact) ;
-- nom et coordonnées de la personne en charge de la musique.
+- Deuxième contact de la section « chanson, discours, surprise » : bloc prêt en commentaire dans les deux pages.
 
-Les deux pages partagent le même style. Une modification de texte commune (couchage, chant, contact) est à faire dans les deux fichiers.
+Les deux pages partagent le même style. Une modification de texte commune (couchage, surprises, contact) est à faire dans les deux fichiers.
