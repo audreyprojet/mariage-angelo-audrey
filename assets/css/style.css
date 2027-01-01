@@ -233,7 +233,8 @@ img { max-width: 100%; display: block; }
 /* ---------- 9. Couchage ---------- */
 .price { text-align: center; margin: 2.5rem 0; }
 .price__amount { font-family: var(--font-serif); font-size: clamp(3rem, 10vw, 4.5rem); color: var(--brown); line-height: 1; margin: 0; }
-.price__unit { color: var(--muted); letter-spacing: .08em; }
+.price__unit { color: var(--muted); letter-spacing: .08em; line-height: 1.35; }
+.price__unit em { color: inherit; font-style: italic; }
 .notice {
   position: relative; margin-top: var(--lace-h);
   border: 0; border-radius: 0; background: var(--rose-light);
