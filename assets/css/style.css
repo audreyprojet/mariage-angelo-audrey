@@ -88,13 +88,17 @@ img { max-width: 100%; display: block; }
 .site-header {
   position: fixed; inset: 0 0 auto; z-index: 50;
   height: var(--header-h);
-  transition: background .3s, box-shadow .3s;
 }
-.site-header.is-scrolled {
+/* Le fond clair est sur un pseudo-élément : un backdrop-filter posé sur l'en-tête lui-même
+   enfermerait le menu mobile (position: fixed) dans les 64px de l'en-tête. */
+.site-header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
   background: rgba(247, 240, 232, .95);
-  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
   box-shadow: 0 1px 0 var(--line);
+  opacity: 0; transition: opacity .3s;
 }
+.site-header.is-scrolled::before { opacity: 1; }
 .nav {
   height: 100%;
   width: min(1100px, 100% - 2.5rem);
@@ -143,8 +147,10 @@ img { max-width: 100%; display: block; }
   .nav-open .nav__bar::after { transform: translateY(-7px) rotate(-45deg); }
   .nav-open .nav__logo { color: var(--ink); }
 
+  .nav__toggle { z-index: 2; }
+  .nav__logo { position: relative; z-index: 2; }
   .nav__menu {
-    position: fixed; inset: 0; z-index: -1;
+    position: fixed; inset: 0; z-index: 1;
     flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
     background: var(--cream);
     opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
