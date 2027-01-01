@@ -2,6 +2,8 @@
 
 Site du mariage d'Angelo et Audrey, le samedi 27 février 2027.
 
+Adresse : https://février2027-ang-aud.fr (fichier `CNAME` en punycode : `xn--fvrier2027-ang-aud-bwb.fr`). Page des invités à partir de 15h : https://février2027-ang-aud.fr/invitation/
+
 ## Structure
 
 ```
