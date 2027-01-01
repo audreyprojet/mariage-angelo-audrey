@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -26,6 +26,7 @@
         <li><a href="#lieux">Lieux</a></li>
         <li><a href="#couchage">Dormir sur place</a></li>
         <li><a href="#musique">Chanter</a></li>
+        <li><a href="#confirmer">Confirmer</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -36,14 +37,12 @@
     <!-- ========== HERO ========== -->
     <section class="hero" id="accueil">
       <div class="hero__inner">
-        <p class="hero__kicker">Nous nous marions</p>
         <h1 class="hero__names">Angelo <span class="hero__amp">&amp;</span> Audrey</h1>
         <p class="hero__date">
           <time datetime="2027-02-27">Samedi 27 février 2027</time>
         </p>
-        <p class="hero__place">Courdimanche · Cergy · Vexin-sur-Epte</p>
 
-        <div class="countdown" id="countdown" aria-label="Compte à rebours jusqu'au mariage">
+        <div class="countdown" id="countdown" data-target="2027-02-27T13:15:00+01:00" aria-label="Compte à rebours jusqu'au mariage">
           <div class="countdown__item"><span data-unit="days">--</span><small>jours</small></div>
           <div class="countdown__item"><span data-unit="hours">--</span><small>heures</small></div>
           <div class="countdown__item"><span data-unit="minutes">--</span><small>minutes</small></div>
@@ -61,13 +60,15 @@
         <h2 class="section__title">Programme</h2>
 
         <ol class="timeline">
+          <!-- mairie:debut -->
           <li class="timeline__item">
-            <time class="timeline__time" datetime="2027-02-27T13:00">13h</time>
+            <time class="timeline__time" datetime="2027-02-27T13:15">13h15</time>
             <div class="timeline__body">
               <h3>Union civile</h3>
               <p>Mairie de Courdimanche</p>
             </div>
           </li>
+          <!-- mairie:fin -->
           <li class="timeline__item">
             <time class="timeline__time" datetime="2027-02-27T15:00">15h</time>
             <div class="timeline__body">
@@ -93,8 +94,9 @@
         <h2 class="section__title">Lieux et adresses</h2>
 
         <div class="cards">
+          <!-- mairie:debut -->
           <article class="card">
-            <p class="card__time">13h</p>
+            <p class="card__time">13h15</p>
             <h3 class="card__title">Union civile</h3>
             <p class="card__place">Mairie de Courdimanche</p>
             <address>Rue Vieille Saint-Martin<br>95800 Courdimanche</address>
@@ -105,6 +107,7 @@
                  href="https://waze.com/ul?q=Rue%20Vieille%20Saint-Martin%2095800%20Courdimanche&amp;navigate=yes">Waze</a>
             </div>
           </article>
+          <!-- mairie:fin -->
 
           <article class="card">
             <p class="card__time">15h</p>
@@ -147,7 +150,7 @@
         </p>
 
         <div class="price">
-          <p class="price__amount">37,25 €</p>
+          <p class="price__amount">38 €</p>
           <p class="price__unit">par personne, pour la nuit</p>
         </div>
 
@@ -164,7 +167,7 @@
     </section>
 
     <!-- ========== CHANTER PENDANT LE REPAS ========== -->
-    <section class="section section--tinted" id="musique">
+    <section class="section section--rose" id="musique">
       <div class="container container--narrow">
         <p class="section__kicker">Pendant le repas</p>
         <h2 class="section__title">Envie de chanter ?</h2>
@@ -173,7 +176,7 @@
           Un moment musical est prévu pendant le repas : chacun pourra chanter s'il en a envie.
         </p>
         <p>
-          Vous pouvez tout à fait vous décider sur place. Mais si vous savez déjà ce que vous aimeriez
+          Vous pouvez tout à fait décider sur place. Mais si vous savez déjà ce que vous aimeriez
           chanter, prévenez à l'avance la personne qui s'occupe de la musique et indiquez-lui le morceau.
           Plus c'est préparé, plus ce sera simple le jour J. Ce n'est pas obligatoire, et rien ne presse.
         </p>
@@ -183,6 +186,27 @@
           <!-- À COMPLÉTER : nom et téléphone ou e-mail de la personne en charge de la musique -->
           <p class="contact-card__name">Nom à venir</p>
           <p class="contact-card__info">Coordonnées bientôt disponibles</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONFIRMER SA PRÉSENCE ========== -->
+    <section class="section section--tinted" id="confirmer">
+      <div class="container container--narrow">
+        <p class="section__kicker">Votre réponse</p>
+        <h2 class="section__title">Confirmez votre présence</h2>
+
+        <p class="lead">
+          Merci de nous confirmer votre venue avant le <strong>17&nbsp;janvier 2027</strong>.
+        </p>
+
+        <div class="rsvp">
+          <p>Envoyez-nous simplement un message en indiquant :</p>
+          <ul class="rsvp__list">
+            <li>le nombre de personnes présentes ;</li>
+            <li>si vous souhaitez dormir sur place ;</li>
+            <li>vos éventuelles allergies ou régimes alimentaires.</li>
+          </ul>
         </div>
       </div>
     </section>
