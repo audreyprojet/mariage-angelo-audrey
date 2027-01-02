@@ -345,3 +345,4 @@ img { max-width: 100%; display: block; }
 .verse__ref {
   margin-top: 1.5rem; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rose-deep);
 }
+.section--stripes .container--narrow { width: min(720px, 100% - 4.5rem); }
