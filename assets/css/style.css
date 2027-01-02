@@ -315,28 +315,23 @@ img { max-width: 100%; display: block; }
 .contact-card__info a:hover { color: var(--brown); }
 #musique .contact-grid { margin-top: 2rem; }
 
-/* ---------- 15. Verset (rayures bleu/beige, bloc beige) ---------- */
+/* ---------- 15. Verset (toile à rayures, bloc beige) ---------- */
 .section--stripes {
   --bg: var(--cream);
-  background: repeating-linear-gradient(90deg,
-    var(--cream) 0 18px,
-    var(--blue) 18px 36px);
+  /* Toile à rayures : larges bandes beiges, bandes bleues, fin liseré marron, texture de tissu */
+  background:
+    repeating-linear-gradient(0deg, rgba(59, 37, 25, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(59, 37, 25, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg,
+      var(--cream) 0 36px, var(--brown) 36px 39px,
+      var(--blue) 39px 61px, var(--brown) 61px 64px);
 }
 .verse {
-  position: relative; margin: var(--lace-h) auto; max-width: 620px;
+  position: relative; margin: 0 auto; max-width: 620px;
   --bg: var(--cream); background: var(--cream);
   padding: clamp(2.5rem, 6vw, 3.5rem) clamp(1.5rem, 5vw, 3rem);
   text-align: center;
 }
-.verse::before,
-.verse::after {
-  content: ""; position: absolute; left: 0; right: 0; height: var(--lace-h);
-  background: var(--cream);
-  -webkit-mask: var(--lace) repeat-x center / 48px var(--lace-h);
-          mask: var(--lace) repeat-x center / 48px var(--lace-h);
-}
-.verse::before { top: calc(var(--lace-h) * -1 + 1px); }
-.verse::after { bottom: calc(var(--lace-h) * -1 + 1px); transform: scaleY(-1); }
 .verse__text { margin: 0; }
 .verse__text p {
   font-family: var(--font-serif); font-style: italic;
