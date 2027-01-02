@@ -314,3 +314,34 @@ img { max-width: 100%; display: block; }
 .contact-card__info a { text-decoration: none; font-size: 1.15rem; color: var(--ink); }
 .contact-card__info a:hover { color: var(--brown); }
 #musique .contact-grid { margin-top: 2rem; }
+
+/* ---------- 15. Verset (rayures bleu/beige, bloc beige) ---------- */
+.section--stripes {
+  --bg: var(--cream);
+  background: repeating-linear-gradient(90deg,
+    var(--cream) 0 18px,
+    var(--blue) 18px 36px);
+}
+.verse {
+  position: relative; margin: var(--lace-h) auto; max-width: 620px;
+  --bg: var(--cream); background: var(--cream);
+  padding: clamp(2.5rem, 6vw, 3.5rem) clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+}
+.verse::before,
+.verse::after {
+  content: ""; position: absolute; left: 0; right: 0; height: var(--lace-h);
+  background: var(--cream);
+  -webkit-mask: var(--lace) repeat-x center / 48px var(--lace-h);
+          mask: var(--lace) repeat-x center / 48px var(--lace-h);
+}
+.verse::before { top: calc(var(--lace-h) * -1 + 1px); }
+.verse::after { bottom: calc(var(--lace-h) * -1 + 1px); transform: scaleY(-1); }
+.verse__text { margin: 0; }
+.verse__text p {
+  font-family: var(--font-serif); font-style: italic;
+  font-size: clamp(1.45rem, 4.2vw, 1.9rem); line-height: 1.45; color: var(--ink); margin: 0;
+}
+.verse__ref {
+  margin-top: 1.5rem; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rose-deep);
+}
