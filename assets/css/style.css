@@ -314,3 +314,30 @@ img { max-width: 100%; display: block; }
 .contact-card__info a { text-decoration: none; font-size: 1.15rem; color: var(--ink); }
 .contact-card__info a:hover { color: var(--brown); }
 #musique .contact-grid { margin-top: 2rem; }
+
+/* ---------- 15. Verset (toile à rayures, bloc beige) ---------- */
+.section--stripes {
+  --bg: var(--cream);
+  /* Toile à rayures : larges bandes beiges, bandes bleues, fin liseré marron, texture de tissu */
+  background:
+    repeating-linear-gradient(0deg, rgba(59, 37, 25, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(59, 37, 25, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg,
+      var(--cream) 0 36px, var(--brown) 36px 39px,
+      var(--blue) 39px 61px, var(--brown) 61px 64px);
+}
+.verse {
+  position: relative; margin: 0 auto; max-width: 620px;
+  --bg: var(--cream); background: var(--cream);
+  padding: clamp(2.5rem, 6vw, 3.5rem) clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+}
+.verse__text { margin: 0; }
+.verse__text p {
+  font-family: var(--font-serif); font-style: italic;
+  font-size: clamp(1.45rem, 4.2vw, 1.9rem); line-height: 1.45; color: var(--ink); margin: 0;
+}
+.verse__ref {
+  margin-top: 1.5rem; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rose-deep);
+}
+.section--stripes .container--narrow { width: min(720px, 100% - 4.5rem); }
